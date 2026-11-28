@@ -3,10 +3,10 @@ import { Code2, Rocket, Smartphone, CloudCog } from "lucide-react";
 import { SectionLabel } from "../components/SectionLabel";
 
 const STATS = [
-  { icon: Rocket, value: "10+", label: "Projects Built" },
-  { icon: Code2, value: "Full-Stack", label: "Development" },
-  { icon: Smartphone, value: "Web + Mobile", label: "Platforms" },
-  { icon: CloudCog, value: "Cloud & DevOps", label: "Deployment" },
+  { icon: CloudCog, value: "DevOps", label: "Primary Discipline" },
+  { icon: Rocket, value: "DevSecOps", label: "Secure Delivery" },
+  { icon: Smartphone, value: "SaaS & Cloud", label: "Application Domain" },
+  { icon: Code2, value: "PERN Stack", label: "Development" },
 ];
 
 export function About() {
@@ -23,23 +23,23 @@ export function About() {
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           >
             <h2 className="font-display text-3xl font-semibold leading-tight text-white sm:text-4xl">
-              Turning ideas into <span className="text-gradient">reliable, production-grade</span> software.
+              Building secure systems with <span className="text-gradient">automated, reliable delivery</span>.
             </h2>
             <div className="mt-6 space-y-4 text-white/60">
               <p>
-                I'm a Full-Stack Web &amp; Mobile Developer based in Lahore, working across the PERN
-                stack, React Native, and cloud infrastructure to ship products end-to-end — from
-                database schema to deployed UI.
+                I'm a DevOps and DevSecOps engineer based in Lahore, specializing in secure cloud
+                infrastructure, CI/CD automation, containerized deployments, and resilient production
+                environments.
               </p>
               <p>
-                My work spans SaaS dashboards, academy management platforms, enterprise reporting
-                systems, and cross-platform mobile apps — always with a focus on clean architecture,
-                secure APIs, and interfaces that feel effortless to use.
+                My work focuses on reducing deployment risk and delivery time while embedding security
+                throughout the software lifecycle. I build cloud-hosted SaaS platforms that combine
+                reliable operations with scalable application architecture.
               </p>
               <p>
-                Beyond writing code, I care about the full lifecycle of a product: CI/CD pipelines,
-                containerized deployments, and performance tuning that keeps applications fast as they
-                scale.
+                I complement DevOps expertise with PERN stack development, using React, Node.js,
+                Express, and PostgreSQL to deliver complete, maintainable systems from application code
+                through infrastructure and monitoring.
               </p>
             </div>
 
@@ -74,7 +74,7 @@ export function About() {
               <div className="absolute inset-10 overflow-hidden rounded-full border-4 border-white/10 shadow-[0_8px_50px_rgba(124,92,255,0.25)]">
                 <img
                   src="/images/Ali-Rizwan.jpeg"
-                  alt="Rizwan Bhatti — Full-Stack Web & Mobile Developer"
+                  alt="Ali Rizwan — DevOps & DevSecOps Engineer"
                   className="h-full w-full object-cover"
                 />
               </div>

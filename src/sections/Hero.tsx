@@ -51,7 +51,7 @@ export function Hero() {
             variants={fadeUp}
             className="mb-3 font-mono text-sm uppercase tracking-[0.3em] text-violet-300/80"
           >
-            Hi, I'm Rizwan Bhatti
+            Hi, I'm Ali Rizwan
           </motion.p>
 
           <motion.h1
@@ -61,7 +61,7 @@ export function Hero() {
             variants={fadeUp}
             className="font-display text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl md:text-6xl"
           >
-            Full-Stack <span className="text-gradient">Web &amp; Mobile</span> Developer
+            <span className="text-gradient">DevOps &amp; DevSecOps</span> Engineer
           </motion.h1>
 
           <motion.p
@@ -71,8 +71,8 @@ export function Hero() {
             variants={fadeUp}
             className="mt-6 max-w-xl text-base leading-relaxed text-white/60 sm:text-lg"
           >
-            I build scalable, modern, and high-performance web and mobile applications with
-            clean architecture, beautiful interfaces, and reliable backend systems.
+            I build secure cloud platforms and SaaS systems with automated CI/CD,
+            containerized deployments, infrastructure reliability, and built-in security.
           </motion.p>
 
           <motion.div custom={4} initial="hidden" animate="show" variants={fadeUp} className="mt-10 flex flex-wrap items-center gap-4">

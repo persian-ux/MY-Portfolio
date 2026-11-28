@@ -41,7 +41,7 @@ export function Navbar() {
           }}
           className="font-display text-lg font-semibold tracking-tight text-white"
         >
-          Rizwan<span className="text-violet-400">.</span>
+          Ali<span className="text-violet-400">.</span>
         </a>
 
         <ul className="hidden items-center gap-1 lg:flex">

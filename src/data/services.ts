@@ -7,10 +7,17 @@ export interface Service {
 
 export const SERVICES: Service[] = [
   {
-    id: "web-development",
-    title: "Full-Stack Web Development",
+    id: "cloud-devops",
+    title: "Cloud & DevSecOps",
     description:
-      "Modern, scalable web applications using React, TypeScript, Node.js, Express, and PostgreSQL — built for performance and long-term maintainability.",
+      "Docker, AWS, CI/CD pipelines, infrastructure automation, security scanning, and secure deployment workflows for reliable cloud operations.",
+    icon: "cloud",
+  },
+  {
+    id: "web-development",
+    title: "PERN Stack SaaS Development",
+    description:
+      "Secure, scalable SaaS applications using React, Node.js, Express, and PostgreSQL — built for performance, reliability, and long-term maintainability.",
     icon: "code",
   },
   {
@@ -26,13 +33,6 @@ export const SERVICES: Service[] = [
     description:
       "Secure REST APIs, authentication systems, database architecture, and scalable backend services built to handle real-world business logic.",
     icon: "server",
-  },
-  {
-    id: "cloud-devops",
-    title: "Cloud & DevOps",
-    description:
-      "Docker, AWS, CI/CD pipelines, Jenkins, and Nginx configuration for automated, reliable deployment workflows.",
-    icon: "cloud",
   },
   {
     id: "ai-integration",

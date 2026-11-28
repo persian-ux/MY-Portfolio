@@ -10,10 +10,10 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-8 px-6 text-center sm:flex-row sm:justify-between sm:text-left">
         <div>
           <p className="font-display text-lg font-semibold text-white">
-            Rizwan Bhatti <span className="text-white/30">—</span>{" "}
-            <span className="text-white/50">Full-Stack Web &amp; Mobile Developer</span>
+            Ali Rizwan <span className="text-white/30">—</span>{" "}
+            <span className="text-white/50">DevOps &amp; DevSecOps Engineer</span>
           </p>
-          <p className="mt-2 text-xs text-white/35">© 2026 Rizwan Bhatti. All rights reserved.</p>
+          <p className="mt-2 text-xs text-white/35">© 2026 Ali Rizwan. All rights reserved.</p>
         </div>
 
         <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-6 gap-y-2">
@@ -39,7 +39,7 @@ export function Footer() {
             <GithubIcon className="h-4 w-4" />
           </a>
           <a
-            href="https://www.linkedin.com/in/rizwan-bhatti-091119284/"
+            href="https://www.linkedin.com/in/ali-rizwan-091119284/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"

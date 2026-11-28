@@ -25,7 +25,7 @@ const CONTACT_LINKS = [
 
 const SOCIALS = [
   { icon: GithubIcon, label: "GitHub", href: "https://github.com/persian-ux" },
-  { icon: LinkedinIcon, label: "LinkedIn", href: "https://www.linkedin.com/in/rizwan-bhatti-091119284/" },
+  { icon: LinkedinIcon, label: "LinkedIn", href: "https://www.linkedin.com/in/ali-rizwan-091119284/" },
 ];
 
 function validate(values: FormState): Errors {

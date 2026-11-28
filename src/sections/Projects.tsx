@@ -14,8 +14,8 @@ export function Projects() {
             </h2>
           </div>
           <p className="max-w-sm text-sm text-white/50">
-            A collection of academy platforms, enterprise systems, and mobile apps —
-            structured so each can be swapped with live case studies as they ship.
+            A collection of cloud-deployed SaaS platforms, secure systems, AI tools, and
+            PERN applications designed for automated, reliable delivery.
           </p>
         </div>
 
