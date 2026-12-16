@@ -48,17 +48,6 @@ export const PROJECTS: Project[] = [
     featured: true,
   },
   {
-    id: "zen-life",
-    name: "Zen-Life — Wellness App",
-    category: "Mobile Application",
-    description:
-      "A wellness-focused React Native application featuring productivity tools and habit-tracking components designed to improve focus, mental health, and daily routines.",
-    image: "/images/project-zenlife.jpg",
-    tech: ["React Native", "Expo", "Firebase"],
-    github: "https://github.com/persian-ux",
-    demo: "#",
-  },
-  {
     id: "nouman-academy",
     name: "Nouman Science Academy",
     category: "Academy Management System",
@@ -70,6 +59,17 @@ export const PROJECTS: Project[] = [
     demo: "https://nouman-academy.vercel.app/",
   },
   {
+    id: "zen-life",
+    name: "ZenLife — Wellness App",
+    category: "Mobile Application",
+    description:
+      "A wellness-focused React Native application featuring productivity tools and habit-tracking components designed to improve focus, mental health, and daily routines.",
+    image: "/images/project-zenlife.jpg",
+    tech: ["React Native", "Expo", "Firebase"],
+    github: "https://github.com/persian-ux",
+    demo: "#",
+  },
+  {
     id: "fyp-football-academy",
     name: "Sportsphere — Football Academy Management System",
     category: "Full-Stack Academy Management",
@@ -78,6 +78,6 @@ export const PROJECTS: Project[] = [
     image: "/images/project-sports.jpg",
     tech: ["React", "Vite", "Django", "Python", "MySQL", "REST API"],
     github: "https://github.com/persian-ux/FYP-Football-Academy-Frontend",
-    demo: "#",
+    demo: "https://sportspheres.vercel.app/",
   },
 ];
