@@ -59,15 +59,15 @@ export const PROJECTS: Project[] = [
     demo: "https://nouman-academy.vercel.app/",
   },
   {
-    id: "zen-life",
-    name: "ZenLife — Wellness App",
-    category: "Mobile Application",
+    id: "shield-siem-lite",
+    name: "Shield SIEM Lite",
+    category: "Security Monitoring Dashboard",
     description:
-      "A wellness-focused React Native application featuring productivity tools and habit-tracking components designed to improve focus, mental health, and daily routines.",
-    image: "/images/project-zenlife.jpg",
-    tech: ["React Native", "Expo", "Firebase"],
-    github: "https://github.com/persian-ux",
-    demo: "#",
+      "A lightweight security information and event management dashboard for monitoring threats, security events, analytics, and system activity through an interactive operations interface.",
+    image: "/images/project-mafbis.jpg",
+    tech: ["React", "TypeScript", "Vite", "Tailwind CSS"],
+    github: "#",
+    demo: "https://shield-siem.vercel.app/",
   },
   {
     id: "fyp-football-academy",
